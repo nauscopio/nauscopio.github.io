@@ -48,6 +48,16 @@ footer{border-top:1px solid var(--rule);padding:1rem 0 2rem;color:var(--muted);f
 @media(max-width:50rem){article{grid-template-columns:1fr}.art{max-width:19rem}.links{column-gap:1.25rem}.intro{padding-block:1.25rem}footer{gap:0 1rem}}
 @media(max-width:30rem){header{padding-block:1.05rem .85rem;gap:.4rem .8rem}header a{font-size:.94rem}.links{justify-content:flex-start;gap:.45rem 1rem}.tag{letter-spacing:.055em}article{padding:1.55rem 0}.art{max-width:15rem}}
 @media print{body{width:100%}header,article,footer{break-inside:avoid}.primary{background:none;color:var(--blue);padding:0;text-decoration:underline}}
+.report-link{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;width:100%;color:var(--text);font:1rem/1.5 system-ui,"Segoe UI",sans-serif;text-decoration:none;break-inside:avoid}
+.report-link img{display:block;width:100%;max-width:600px;height:auto;margin:auto}
+.report-link h2{color:var(--navy);font:bold clamp(1.7rem,2.65vw,2.25rem)/1.13 Georgia,serif;letter-spacing:-.03em;text-wrap:balance;margin:.65rem 0 1rem}
+.report-link p{margin:0;text-wrap:pretty}
+.report-link .read{display:inline-block;margin-top:1rem;font-weight:650;color:var(--blue);text-decoration:underline;text-underline-offset:.2em}
+.report-link:hover .read{text-decoration-thickness:2px}
+@media(max-width:72rem){.report-link{grid-template-columns:minmax(0,55fr) minmax(0,45fr)}}
+@media(max-width:54rem){.report-link{grid-template-columns:minmax(0,1fr);max-width:600px;margin-inline:auto;gap:1.2rem}}
+@media print{.report-link{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+main>.report-link{border-top:1px solid var(--rule);padding-block:clamp(2rem,4vw,3.4rem)}
 </style>
 </head>
 <body>
@@ -68,7 +78,6 @@ footer{border-top:1px solid var(--rule);padding:1rem 0 2rem;color:var(--muted);f
 <p class="byline">maty @nauscopio + IA</p>
 <div class="links">
 <a class="primary" href="https://nauscopio.github.io/financiacion-autonomica/">Leer el artículo</a>
-<a href="https://nauscopio.blogspot.com/p/espana-como-reducir-la-brecha-de.html">Consultar el informe</a>
 </div>
 </div>
 <svg class="art" viewBox="0 0 510 350" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -103,6 +112,15 @@ footer{border-top:1px solid var(--rule);padding:1rem 0 2rem;color:var(--muted);f
 <circle cx="256" cy="226" r="10" fill="#fff9ee" stroke="#172b43" stroke-width="3"/><circle cx="256" cy="226" r="4" fill="#172b43"/>
 </g></svg>
 </article>
+<a class="report-link" href="https://nauscopio.blogspot.com/p/espana-como-reducir-la-brecha-de.html" aria-labelledby="report-title">
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBWIlXl_1GaQxc1nWqjaN0oGhWYfPyWDZ5EgAHQKDsuQosRDt3YFGgxD31TsPGST0mcft1KWxtkyTQUjMuhZXHerExhtIx6pT2xo4lDVcxC8CmnaMSAEjtpEf8sDV37Zb2aDDJmNnBTIAWVWtT2WBUysQV2yMSemRGBGa5tjRaHPWAt1pj2UGWKA/s1600/Financiacion-ES-600.jpg" alt="En la simulación, la brecha entre el País Vasco y Madrid pasa de 2.282 a 570,50 euros por habitante ajustado." width="600" height="338" loading="lazy" decoding="async">
+<div>
+<p class="tag">Informe · España</p>
+<h2 id="report-title">Cómo reducir la brecha de financiación entre comunidades autónomas</h2>
+<p>¿Cuánto ganaría o cedería cada comunidad si se redujera en tres cuartas partes su distancia respecto a la media? Consulta las cifras de las 17 autonomías y compara los plazos de la reforma.</p>
+<span class="read">Leer el informe y consultar los cálculos</span>
+</div>
+</a>
 </main>
 <footer><span>Nauscopio · Historia y economía</span><a href="https://github.com/nauscopio/nauscopio.github.io">Código de la portada</a></footer>
 </body>
